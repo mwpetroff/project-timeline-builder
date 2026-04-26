@@ -1,0 +1,3 @@
+# Project Timeline Builder
+
+Initializing repository...
